@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>شرح مفاهيم درجة الحرارة</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Cairo', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .rtl {
+            direction: rtl;
+        }
+        .section-card {
+            background-color: white;
+            border-radius: 0.75rem;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .section-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+        }
+        h1, h2, h3 {
+            font-weight: 700;
+        }
+        .gradient-text {
+            background: linear-gradient(to left, #1e40af, #3b82f6);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .quiz-answer {
+            display: none;
+            transition: all 0.5s ease-in-out;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800 rtl">
+
+    <!-- Header -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <h1 class="text-2xl font-bold text-blue-800">ملخص درجة الحرارة</h1>
+            <div class="hidden md:flex space-x-4 space-x-reverse">
+                <a href="#zeroth-law" class="text-gray-600 hover:text-blue-600">القانون الصفري</a>
+                <a href="#thermometers" class="text-gray-600 hover:text-blue-600">مقاييس الحرارة</a>
+                <a href="#expansion" class="text-gray-600 hover:text-blue-600">التمدد الحراري</a>
+                <a href="#ideal-gas" class="text-gray-600 hover:text-blue-600">الغاز المثالي</a>
+                <a href="#quiz" class="text-gray-600 hover:text-blue-600">اختبر معلوماتك</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-6 py-12">
+
+        <!-- Introduction -->
+        <div class="text-center mb-12">
+            <h1 class="text-4xl md:text-5xl font-bold mb-4 gradient-text">استكشاف عالم الديناميكا الحرارية</h1>
+            <p class="text-lg text-gray-600 max-w-3xl mx-auto">هذه الصفحة تلخص المفاهيم الأساسية في الفصل 19 من ملف PDF، وتغطي كل شيء من تعريف درجة الحرارة إلى سلوك الغازات المثالية.</p>
+        </div>
+
+        <!-- Section 1: Temperature and the Zeroth Law of Thermodynamics -->
+        <section id="zeroth-law" class="section-card">
+            <h2 class="text-3xl font-bold text-blue-700 mb-6">1. درجة الحرارة والقانون الصفري</h2>
+            <div class="space-y-4 text-lg">
+                <p><strong class="text-blue-600">درجة الحرارة:</strong> هي خاصية فيزيائية تحدد ما إذا كان جسم ما في حالة توازن حراري مع أجسام أخرى. ببساطة، هي مقياس "سخونة" أو "برودة" الجسم.</p>
+                <p><strong class="text-blue-600">الاتصال الحراري:</strong> يحدث عندما يمكن للطاقة أن تنتقل بين جسمين بسبب اختلاف درجات الحرارة بينهما.</p>
+                <p><strong class="text-blue-600">التوازن الحراري:</strong> هي الحالة التي يصل إليها جسمان متصلان حرارياً عندما يتوقفان عن تبادل الطاقة. في هذه الحالة، يكون لهما نفس درجة الحرارة.</p>
+                <div class="bg-blue-50 border-r-4 border-blue-500 p-4 rounded-lg">
+                    <h3 class="text-xl font-semibold mb-2">القانون الصفري للديناميكا الحرارية</h3>
+                    <p>"إذا كان الجسم (أ) في حالة توازن حراري مع الجسم (ج)، والجسم (ب) في حالة توازن حراري مع الجسم (ج) أيضاً، فإن الجسمين (أ) و(ب) في حالة توازن حراري مع بعضهما البعض."</p>
+                    <p class="mt-2 text-gray-600">هذا القانون هو الأساس المنطقي لعمل مقاييس الحرارة (الترمومترات)، حيث يعتبر الترمومتر هو الجسم (ج).</p>
+                </div>
+            </div>
+        </section>
+        
+        <!-- New Section: Internal Energy -->
+        <section id="internal-energy" class="section-card">
+            <h2 class="text-3xl font-bold text-blue-700 mb-6">2. الطاقة الداخلية ودرجة الحرارة</h2>
+            <div class="space-y-4 text-lg">
+                <p>من المهم التمييز بين درجة الحرارة والطاقة الداخلية للجسم.</p>
+                <p><strong class="text-blue-600">درجة الحرارة:</strong> هي مقياس لـ<strong class="font-semibold">متوسط الطاقة الحركية</strong> لجزيئات المادة. كلما تحركت الجزيئات أسرع، زادت درجة الحرارة.</p>
+                <p><strong class="text-blue-600">الطاقة الداخلية:</strong> هي <strong class="font-semibold">مجموع كل الطاقات</strong> داخل الجسم، وتشمل الطاقة الحركية (الناتجة عن حركة الجزيئات) والطاقة الكامنة (الناتجة عن القوى بين الجزيئات).</p>
+                <div class="bg-teal-50 border-r-4 border-teal-500 p-4 rounded-lg">
+                    <h3 class="text-xl font-semibold mb-2">مثال توضيحي</h3>
+                    <p>تخيل كوبًا من الماء وقطعة من النحاس بنفس الكتلة ونفس درجة الحرارة (مثلاً 20 درجة مئوية). على الرغم من أن لهما نفس درجة الحرارة (أي أن متوسط الطاقة الحركية لجزيئاتهما متساوٍ)، فإن الطاقة الداخلية للماء أكبر بكثير من الطاقة الداخلية للنحاس. السبب هو أن الحرارة النوعية للماء عالية، مما يعني أنه يحتاج طاقة أكبر لرفع درجة حرارته، وبالتالي يخزن طاقة داخلية أكبر عند نفس درجة الحرارة.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 2->3: Thermometers and the Celsius Scale -->
+        <section id="thermometers" class="section-card">
+            <h2 class="text-3xl font-bold text-blue-700 mb-6">3. مقاييس الحرارة ومقياس سلسيوس</h2>
+            <div class="space-y-4 text-lg">
+                <p><strong class="text-blue-600">الترمومتر:</strong> هو جهاز يستخدم لقياس درجة الحرارة. يعتمد عمله على تغير خاصية فيزيائية معينة للمادة مع تغير درجة حرارتها.</p>
+                <h3 class="text-xl font-semibold">خصائص فيزيائية مستخدمة في الترمومترات:</h3>
+                <ul class="list-disc list-inside space-y-2 pr-4">
+                    <li>حجم سائل (مثل الزئبق أو الكحول).</li>
+                    <li>أبعاد مادة صلبة.</li>
+                    <li>ضغط غاز عند حجم ثابت.</li>
+                    <li>المقاومة الكهربائية لموصل.</li>
+                </ul>
+                 <div class="bg-green-50 border-r-4 border-green-500 p-4 rounded-lg">
+                    <h3 class="text-xl font-semibold mb-2">مقياس سلسيوس (Celsius)</h3>
+                    <p>يعتمد على نقطتين مرجعيتين للماء:</p>
+                    <ul class="list-disc list-inside space-y-2 pr-4 mt-2">
+                        <li><strong class="font-semibold">نقطة تجمد الماء:</strong> 0 درجة مئوية (0°C).</li>
+                        <li><strong class="font-semibold">نقطة غليان الماء:</strong> 100 درجة مئوية (100°C).</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3->4: The Absolute Temperature Scale -->
+        <section id="absolute-scale" class="section-card">
+            <h2 class="text-3xl font-bold text-blue-700 mb-6">4. المقياس المطلق (كلفن)</h2>
+            <div class="space-y-4 text-lg">
+                <p><strong class="text-blue-600">ترمومتر الغاز ذو الحجم الثابت:</strong> هو ترمومتر دقيق يعتمد على تغير ضغط الغاز مع درجة الحرارة.</p>
+                <div class="bg-yellow-50 border-r-4 border-yellow-500 p-4 rounded-lg">
+                    <h3 class="text-xl font-semibold mb-2">الصفر المطلق ومقياس كلفن</h3>
+                    <p>عندما يتم تبريد غاز، يقل ضغطه. نظرياً، عند درجة حرارة معينة، سيصل الضغط إلى الصفر. هذه النقطة هي <strong class="font-semibold">الصفر المطلق</strong>.</p>
+                    <ul class="list-disc list-inside space-y-2 pr-4 mt-2">
+                        <li><strong class="font-semibold">الصفر المطلق:</strong> يعادل -273.15 درجة مئوية، وهي أقل درجة حرارة ممكنة نظرياً حيث تتوقف حركة الجزيئات.</li>
+                        <li><strong class="font-semibold">مقياس كلفن (K):</strong> هو المقياس المعتمد في العلوم، ويبدأ من الصفر المطلق (0 كلفن).</li>
+                    </ul>
+                    <p class="mt-4 font-bold text-gray-700">العلاقة بين كلفن وسلسيوس: <code class="bg-gray-200 p-1 rounded">T(K) = T(°C) + 273.15</code></p>
+                </div>
+                 <div class="bg-purple-50 border-r-4 border-purple-500 p-4 rounded-lg mt-6">
+                    <h3 class="text-xl font-semibold mb-2">مقارنة بين مقاييس الحرارة</h3>
+                    <table class="w-full text-center mt-2">
+                        <thead><tr class="bg-purple-100"><th class="p-2">الظاهرة</th><th class="p-2">سلسيوس (°C)</th><th class="p-2">كلفن (K)</th><th class="p-2">فهرنهايت (°F)</th></tr></thead>
+                        <tbody>
+                            <tr><td class="p-2 border">الصفر المطلق</td><td class="p-2 border">-273.15</td><td class="p-2 border">0</td><td class="p-2 border">-459.67</td></tr>
+                            <tr><td class="p-2 border">تجمد الماء</td><td class="p-2 border">0</td><td class="p-2 border">273.15</td><td class="p-2 border">32</td></tr>
+                            <tr><td class="p-2 border">غليان الماء</td><td class="p-2 border">100</td><td class="p-2 border">373.15</td><td class="p-2 border">212</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Section 4->5: Thermal Expansion -->
+        <section id="expansion" class="section-card">
+            <h2 class="text-3xl font-bold text-blue-700 mb-6">5. التمدد الحراري</h2>
+            <div class="space-y-6 text-lg">
+                <p><strong class="text-blue-600">التمدد الحراري:</strong> هو ميل المادة لتغيير أبعادها استجابةً لتغير درجة حرارتها.</p>
+                <div>
+                    <h3 class="text-xl font-semibold">التمدد الخطي (الطولي)</h3>
+                    <p>التغير في طول الجسم: <code class="font-mono bg-gray-100 p-2 rounded">ΔL = α * L₀ * ΔT</code></p>
+                </div>
+                <div>
+                    <h3 class="text-xl font-semibold">التمدد الحجمي</h3>
+                    <p>التغير في حجم الجسم: <code class="font-mono bg-gray-100 p-2 rounded">ΔV = β * V₀ * ΔT</code></p>
+                </div>
+                <div class="bg-orange-50 border-r-4 border-orange-500 p-4 rounded-lg">
+                    <h3 class="text-xl font-semibold mb-2">تطبيقات عملية على التمدد الحراري</h3>
+                    <p><strong class="font-semibold">الشريط ثنائي المعدن:</strong> يتكون من معدنين مختلفين (مثل النحاس والصلب) ملتصقين ببعضهما. عند التسخين، يتمدد أحد المعدنين أكثر من الآخر، مما يؤدي إلى انحناء الشريط. يستخدم هذا المبدأ في منظمات الحرارة (الثرموستات) وقواطع الدوائر الكهربائية.</p>
+                    <p class="mt-2"><strong class="font-semibold">فواصل التمدد:</strong> هي فجوات تترك في الهياكل الكبيرة مثل الجسور والأرصفة للسماح للمواد بالتمدد والتقلص مع تغيرات درجة الحرارة دون أن تتصدع أو تنهار.</p>
+                </div>
+                <div class="bg-red-50 border-r-4 border-red-500 p-4 rounded-lg">
+                    <h3 class="text-xl font-semibold mb-2">السلوك الشاذ للماء</h3>
+                    <p>للماء سلوك فريد؛ فإنه <strong class="font-semibold">يتقلص</strong> عند تسخينه من 0°C إلى 4°C. لذا، تكون كثافته أعلى ما يمكن عند 4°C. هذا هو السبب في أن البحيرات تتجمد من السطح إلى الأسفل، مما يسمح للحياة المائية بالاستمرار في الأعماق.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 5->6: Ideal Gas -->
+        <section id="ideal-gas" class="section-card">
+            <h2 class="text-3xl font-bold text-blue-700 mb-6">6. الغاز المثالي</h2>
+            <div class="space-y-6 text-lg">
+                <p><strong class="text-blue-600">الغاز المثالي:</strong> هو نموذج نظري يصف سلوك الغازات الحقيقية بشكل جيد عند الضغوط المنخفضة.</p>
+                
+                <div class="bg-cyan-50 border-r-4 border-cyan-500 p-4 rounded-lg">
+                    <h3 class="text-xl font-semibold mb-2">المول وعدد أفوجادرو</h3>
+                    <p>للتعبير عن كمية الغاز، نستخدم وحدة <strong class="font-semibold">المول</strong>. مول واحد من أي مادة يحتوي على عدد ثابت من الجسيمات (ذرات أو جزيئات) يسمى <strong class="font-semibold">عدد أفوجادرو</strong>.</p>
+                    <p class="mt-2 font-mono bg-gray-100 p-2 rounded text-center">N_A ≈ 6.022 × 10²³ جسيم/مول</p>
+                    <p class="mt-2">عدد المولات (n) = كتلة العينة (m) / الكتلة المولية (M).</p>
+                </div>
+
+                <div class="bg-indigo-50 border-r-4 border-indigo-500 p-4 rounded-lg">
+                    <h3 class="text-xl font-semibold mb-2">قانون الغاز المثالي (معادلة الحالة)</h3>
+                    <p>يجمع هذا القانون قوانين بويل وشارل وغاي-لوساك في معادلة واحدة تصف العلاقة بين الضغط (P)، والحجم (V)، وعدد المولات (n)، ودرجة الحرارة المطلقة (T).</p>
+                    <p class="mt-4 text-2xl font-mono bg-gray-100 p-4 rounded text-center">PV = nRT</p>
+                    <p class="mt-2 text-sm text-gray-600">حيث R هو ثابت الغازات العام (8.314 J/mol·K).</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- New Quiz Section -->
+        <section id="quiz" class="section-card">
+            <h2 class="text-3xl font-bold text-blue-700 mb-6">7. اختبر معلوماتك!</h2>
+            <div class="space-y-8 text-lg">
+                <!-- Question 1 -->
+                <div class="quiz-item">
+                    <p class="font-semibold">س1: عند وضع جسمين مختلفين في الحجم والكتلة ودرجة الحرارة على اتصال حراري، في أي اتجاه تنتقل الطاقة؟</p>
+                    <div class="mt-2 space-y-1">
+                        <p>أ) من الجسم الأكبر إلى الأصغر.</p>
+                        <p>ب) من الجسم ذي الكتلة الأكبر إلى الأقل.</p>
+                        <p>ج) من الجسم ذي درجة الحرارة الأعلى إلى الأقل.</p>
+                    </div>
+                    <button onclick="toggleAnswer('ans1')" class="mt-3 bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition">أظهر الإجابة</button>
+                    <p id="ans1" class="quiz-answer mt-2 p-3 bg-green-100 text-green-800 rounded-lg"><strong>الإجابة الصحيحة: (ج).</strong> تنتقل الطاقة دائمًا من الجسم الأسخن إلى الجسم الأبرد حتى يصلان إلى التوازن الحراري.</p>
+                </div>
+                <!-- Question 2 -->
+                <div class="quiz-item">
+                    <p class="font-semibold">س2: كرتان مصنوعتان من نفس المعدن ولهما نفس نصف القطر، إحداهما مصمتة والأخرى مجوفة. إذا تم تسخينهما بنفس مقدار الزيادة في درجة الحرارة، فأي كرة تتمدد أكثر؟</p>
+                    <div class="mt-2 space-y-1">
+                        <p>أ) الكرة المصمتة.</p>
+                        <p>ب) الكرة المجوفة.</p>
+                        <p>ج) تتمددان بنفس المقدار.</p>
+                    </div>
+                    <button onclick="toggleAnswer('ans2')" class="mt-3 bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition">أظهر الإجابة</button>
+                    <p id="ans2" class="quiz-answer mt-2 p-3 bg-green-100 text-green-800 rounded-lg"><strong>الإجابة الصحيحة: (ج).</strong> التمدد الحراري يعتمد على أبعاد المادة الخارجية. الفجوة في الكرة المجوفة تتمدد كما لو كانت مليئة بنفس المادة، لذا فإن التمدد الخارجي للكرتين يكون متماثلاً.</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white text-center p-4 mt-8">
+        <p>تم تحديث هذه الصفحة لتشمل شرحًا أكثر تفصيلاً.</p>
+    </footer>
+    
+    <script>
+        function toggleAnswer(id) {
+            const answer = document.getElementById(id);
+            if (answer.style.display === 'block') {
+                answer.style.display = 'none';
+            } else {
+                answer.style.display = 'block';
+            }
+        }
+    </script>
+</body>
+</html>
+
